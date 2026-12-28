@@ -1,0 +1,21 @@
+{
+  "name": "developer-productivity-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Developer Productivity Dashboard (React + TypeScript + Vite + Tailwind + Express + Prisma + PostgreSQL)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:backend && npm run build:frontend",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix frontend test",
+    "test:e2e": "npm --prefix frontend run test:e2e",
+    "test": "npm run test:backend && npm run test:frontend",
+    "db:generate": "npm --prefix backend run db:generate",
+    "db:migrate": "npm --prefix backend run db:migrate",
+    "db:push": "npm --prefix backend run db:push",
+    "db:seed": "npm --prefix backend run db:seed"
+  }
+}

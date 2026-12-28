@@ -1,28 +1,32 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual Environment
-.venv/
-venv/
-ENV/
-env/
-
-# Node dependencies and build
+# Node dependencies and builds
 node_modules/
 dist/
 build/
+coverage/
+*.tsbuildinfo
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
 
 # Database files
 *.db
 *.sqlite
 *.sqlite3
-dev.db
+backend/data/
 
-# Environment variables & secrets
-.env
-!.env.example
+# Python legacy artifacts (if present locally)
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Testing / Playwright
+playwright-report/
+test-results/
+blob-report/
 
 # IDE & Editor files
 .vscode/
@@ -30,11 +34,6 @@ dev.db
 *.swp
 *.swo
 
-# Testing / Cache
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Operating system files
+# OS files
 .DS_Store
 Thumbs.db
